@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+beautifulsoup4
+matplotlib
+joblib
+tensorflow
+fasttext-wheel
+notebook
+ipykernel
